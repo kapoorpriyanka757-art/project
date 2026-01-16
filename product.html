@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+body{
+    background:#f5f5f5;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    width:98%;
+    margin:auto;
+    padding:10px 0;
+    border-bottom:2px solid #6a9850;
+}
+.logo{
+    width:180px;
+}
+nav ul{
+    display:flex;
+    list-style:none;
+}
+nav ul li{
+    margin:0 20px;
+}
+nav ul li a{
+    font-size:22px;
+    font-weight:bold;
+    color:#222;
+    text-transform:uppercase;
+    text-decoration:none;
+}
+nav ul li a:hover{
+    color:#3e4361;
+    border-bottom:2px solid #3e4361;
+}
+
+/* SEARCH */
+.main{
+    width:100%;
+    background:#2f3e46;
+    padding:25px 0;
+    display:flex;
+    justify-content:center;
+}
+.search{
+    width:40%;
+    min-width:260px;
+    padding:15px 20px;
+    border-radius:12px;
+    border:none;
+    outline:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+/* PRODUCTS */
+.container{
+    width:100%;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:40px 60px;
+}
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition:transform 0.2s ease;
+}
+.card:hover{
+    transform:translateY(-5px);
+}
+.card a{
+    text-decoration:none;
+    color:#000;
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.card h2{
+    padding:15px;
+    font-size:22px;
+    text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .container{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+@media(max-width:480px){
+    .container{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<img src="https://th.bing.com/th/id/OIP.p-EPtWP-eP1Jd8nKeQR9vwHaHa?w=196&h=196&c=7&r=0&o=7&pid=1.7&rm=3" class="logo">
+<ul>
+    <li><a href="index.html">Index</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="product.html">Products</a></li>
+    <li><a href="order.html">Order</a></li>
+    <li><a href="review.html">Review</a></li>
+</ul>
+</nav>
+
+<div class="main">
+<input type="text" placeholder="Search products..." class="search">
+</div>
+
+<div class="container">
+
+<div class="card"><a href="spices.html">
+<img src="https://th.bing.com/th/id/OIP.6GfnkCCw6_6z849y06NNcAHaE7">
+<h2>Spices</h2></a></div>
+
+<div class="card"><a href="fruit.html">
+<img src="https://th.bing.com/th/id/OIP.f1bdO7J6mYKIA3DTZoX4RwHaEf">
+<h2>Fruits</h2></a></div>
+
+<div class="card"><a href="vegetables.html">
+<img src="https://th.bing.com/th/id/OIP.45SqsEvmzgaGTe0-zaP34wHaFj">
+<h2>Vegetables</h2></a></div>
+
+<div class="card"><a href="flour.html">
+<img src="https://th.bing.com/th/id/OIP.XfTVsFvtzvPlXHVh0kZD3AHaE8">
+<h2>Flour</h2></a></div>
+
+<div class="card"><a href="dry fruit.html">
+<img src="https://th.bing.com/th/id/OIP.Iftr8Wr54XNdK1UXn_gkjwHaHa">
+<h2>Dry Fruits</h2></a></div>
+
+<div class="card"><a href="pulses.html">
+<img src="https://th.bing.com/th/id/OIP.I9cf2AE5dIZ9wC99G3Yr_QHaE8">
+<h2>Pulses</h2></a></div>
+
+<div class="card"><a href="chocolate.html">
+<img src="https://th.bing.com/th/id/OIP.NoQx8NPV9Ebg0hFYenmqYAHaEK">
+<h2>Chocolates</h2></a></div>
+
+<div class="card"><a href="oil.html">
+<img src="https://th.bing.com/th/id/OIP.lVFCKAk33CBJdcbdRHFwugHaFj">
+<h2>Oils</h2></a></div>
+
+<div class="card"><a href="namkeen.html">
+<img src="https://th.bing.com/th/id/OIP.Xz1PMHlkYoZQfu5_1rO3IQHaEL">
+<h2>Namkeen</h2></a></div>
+
+</div>
+
+<!-- SEARCH SCRIPT -->
+<script>
+const searchInput = document.querySelector(".search");
+const cards = document.querySelectorAll(".card");
+
+searchInput.addEventListener("keyup", () => {
+    const value = searchInput.value.toLowerCase();
+
+    cards.forEach(card => {
+        const text = card.querySelector("h2").innerText.toLowerCase();
+        card.style.display = text.includes(value) ? "" : "none";
+    });
+});
+</script>
+
+</body>
+</html>

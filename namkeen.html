@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            list-style: none;
+            font-family: sans-serif;
+        }
+        body{
+            background-color: rgb(205, 149, 81);
+        }
+        .main{
+        width: 100%;
+        background-color: #2f3e46;
+        padding: 25px 0;
+        display: flex;
+        justify-content: center;
+    }
+    .search{
+        width: 40%;
+        min-width: 260px;
+        padding: 15px 20px;
+        border-radius: 12px;
+        border: none;
+        outline: none;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:40px 60px;
+}
+
+/* PRODUCT CARD */
+.card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    transition:transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 14px 30px rgba(0,0,0,0.18);
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.card-content{
+    padding:18px;
+}
+.card h2{
+    font-size:22px;
+    margin-bottom:6px;
+}
+.price{
+    font-size:20px;
+    font-weight:bold;
+    color:#2e7d32;
+    margin-bottom:4px;
+}
+.unit{
+    font-size:14px;
+    color:#666;
+}
+.rating{
+    color:#f9a825;
+    margin:6px 0;
+}
+.btn{
+    display:block;
+    margin-top:12px;
+    padding:12px;
+    text-align:center;
+    background:#6a9850;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.btn:hover{
+    background:#567c40;
+}
+  .container{ padding: 20px;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 2fr 2fr 2fr;
+    grid-gap: 20px;
+  }
+  .nav-btn{
+  background:#6a9850;
+  color:white;
+  padding:12px 20px;
+  margin-right:20px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+.nav-btn:hover{
+  background:#567c40;
+}
+
+
+   
+</style>
+</head>
+<body>
+    <div class="main">
+        <a href="index.html" class="nav-btn">Home</a>
+        <input type="text" placeholder="Search here..." class="search">
+
+    </div>
+    <div class="container">
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.7Xx-PvVSGPzbJoIlRNLC3AHaHa?w=192&h=192&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Khatta Meetha</h2>
+<div class="price">₹100</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Khatta Meetha"
+        data-price="100"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.vgWdxAMOiqPffDekMdpq9gHaHa?w=182&h=182&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Panchratan</h2>
+<div class="price">₹130</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Panchratan"
+        data-price="130"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.OQETHVeD5V9evZBJtc62-wHaHa?w=189&h=189&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Navrattan</h2>
+<div class="price">₹150</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Navrattan"
+        data-price="150"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.97bqkEGZqAt7xMGQxiksMwHaJl?w=153&h=198&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Aloo Bhujia </h2>
+<div class="price">₹160</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Aloo Bhujia"
+        data-price="160"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.ZzBx-JzgU-SbFtz3_FyNXQHaHa?w=182&h=182&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Punjabi Tadka</h2>
+<div class="price">₹150</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Punjabi Tadka"
+        data-price="150"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.46peYRo0BREKhVffHN6LBAHaHa?w=191&h=191&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Moong Dal</h2>
+<div class="price">₹220</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Moong Dal"
+        data-price="220"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.z6xKEXC2k8TGEz9GVikkkgHaGk?w=209&h=185&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Dal Biji</h2>
+<div class="price">₹90</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Dal Biji"
+        data-price="90"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.obTlZ2nlUllDhJBoQMkbxgHaHa?w=176&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Mathri</h2>
+<div class="price">₹140</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Mathri"
+        data-price="14
+        0"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.uv8HhPTn5f-Nn43e6bhHdQAAAA?w=135&h=193&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Gathiya</h2>
+<div class="price">₹100</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Gathiya"
+        data-price="100"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.jvIz84mNsRtR_4K9oYFsQAAAAA?w=150&h=193&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Chana Pataka</h2>
+<div class="price">₹120</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Chana Pataka"
+        data-price="120"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.GwGGZnChtGoFDihPNOz8QwHaKB?w=130&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Crispy Chips</h2>
+<div class="price">₹120</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Crispy Chips"
+        data-price="120"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.iPwJ_KyKfp4GogHj0epDeAHaHa?w=194&h=193&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Murukku</h2>
+<div class="price">₹100</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Murukku"
+        data-price="100"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.P70Gv0JyCrH1WO57BER8BAHaHa?w=192&h=192&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Bhakharwadi</h2>
+<div class="price">₹90</div>
+<div class="unit">1 kg pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Bhakharwadi"
+        data-price="90"
+        data-unit="1 kg pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.z-VeznTKngKhPx7ueCoEsQHaHa?w=198&h=198&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Chips</h2>
+<div class="price">₹30</div>
+<div class="unit">67g pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Chips"
+        data-price="30"
+        data-unit="67g pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.WFdy66m6eOffqSm3vKvOgAHaDz?w=317&h=179&c=7&r=0&o=7&pid=1.7&rm=3">
+       <div class="card-content">
+<h2>Kurkure</h2>
+<div class="price">₹35</div>
+<div class="unit">166 g pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Kurkure"
+        data-price="35"
+        data-unit="166g pack">
+  Add to Cart
+</button>
+</div> </div>
+    </div>
+    <script>
+    // Load cart from localStorage
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// Select ALL add-to-cart buttons
+const button = document.querySelectorAll(".add-to-cart");
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+    const item = {
+      name: button.dataset.name,
+      price: Number(button.dataset.price),
+      unit: button.dataset.unit,
+      qty: 1
+    };
+
+    // Check if item already exists
+    const existing = cart.find(i => i.name === item.name);
+
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push(item);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(`${item.name} added to cart`);
+    console.log(cart);
+  });
+});
+
+</script>
+<script>
+  const buttons = document.querySelectorAll(".add-to-cart");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const item = {
+        name: btn.dataset.name,
+        price: btn.dataset.price,
+        unit: btn.dataset.unit,
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      // check if item already exists
+      const existing = cart.find(p => p.name === item.name);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(item);
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+
+      alert("Item added to cart");
+    });
+  });
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            list-style: none;
+            font-family: sans-serif;
+        }
+        body{
+            background-color: rgb(205, 149, 81);
+        }
+        .main{
+        width: 100%;
+        background-color: #2f3e46;
+        padding: 25px 0;
+        display: flex;
+        justify-content: center;
+    }
+    .search{
+        width: 40%;
+        min-width: 260px;
+        padding: 15px 20px;
+        border-radius: 12px;
+        border: none;
+        outline: none;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:40px 60px;
+}
+
+/* PRODUCT CARD */
+.card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    transition:transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 14px 30px rgba(0,0,0,0.18);
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.card-content{
+    padding:18px;
+}
+.card h2{
+    font-size:22px;
+    margin-bottom:6px;
+}
+.price{
+    font-size:20px;
+    font-weight:bold;
+    color:#2e7d32;
+    margin-bottom:4px;
+}
+.unit{
+    font-size:14px;
+    color:#666;
+}
+.rating{
+    color:#f9a825;
+    margin:6px 0;
+}
+.btn{
+    display:block;
+    margin-top:12px;
+    padding:12px;
+    text-align:center;
+    background:#6a9850;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.btn:hover{
+    background:#567c40;
+}
+  .container{ padding: 20px;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 2fr 2fr 2fr;
+    grid-gap: 20px;
+  }
+  .nav-btn{
+  background:#6a9850;
+  color:white;
+  padding:12px 20px;
+  margin-right:20px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+.nav-btn:hover{
+  background:#567c40;
+}
+
+
+        
+   
+  
+    </style>
+</head>
+<body>
+     <div class="main">
+        <a href="index.html" class="nav-btn">Home</a>
+        <input type="text" placeholder="Search here..." class="search">
+
+    </div>
+    <div class="container">
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.PLQUtENCqrMg_rF8_g0QAQHaHa?w=188&h=188&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Whole Wheat Flour</h2>
+<div class="price">₹200</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Whole Wheat Flour"
+        data-price="200"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.udq1KEPVfCy0CxFnvMwoyAHaLW?w=135&h=207&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Maida</h2>
+<div class="price">₹200</div>
+<div class="unit">5kg</div>
+
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Maida"
+        data-price="200"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.9mZE68iJukITSsFQOfQ76QHaJV?w=159&h=200&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Suji</h2>
+<div class="price">₹120</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Suji"
+        data-price="120"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.cJ1gOKvNLcSeRAWU89GHxQHaI2?w=159&h=190&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Rice Flour </h2>
+<div class="price">₹250</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Rice Flour"
+        data-price="250"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.D6pHNr6G5a-yDO5SzlLr_wHaHa?w=195&h=195&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Maize Flour</h2>
+<div class="price">₹300</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Maize Flour"
+        data-price="300"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.idwI_kQTo2mml8apBBTbRwHaJx?w=144&h=191&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Corn Flour</h2>
+<div class="price">₹250</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Corn Flour"
+        data-price="250"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.HTt1rcY_t9eprdGNZlFnrwHaHa?w=192&h=192&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Soya Flour</h2>
+<div class="price">₹700</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Soya Flour"
+        data-price="700"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.6AS9r8wpEHAv3YM8m7BIFAHaJK?w=145&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Sattu Flour</h2>
+<div class="price">₹500</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Sattu Flour"
+        data-price="500"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.awvClNzojWbJuH5vqLUdOwHaHa?w=185&h=185&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Besan/h2>
+<div class="price">₹650</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Besan"
+        data-price="650"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.mB4iflTx7L-gRM-hJib2aQHaGr?w=222&h=200&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Finger Millet Flour</h2>
+<div class="price">₹820</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Finger Millet Flour"
+        data-price="820"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.x35IbiOexmuEoY82Jac6zgHaJN?w=149&h=185&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Sorghum Flour </h2>
+<div class="price">₹250</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Sorghum Flour"
+        data-price="250"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.ut6B72ZE94ilT0UBKqHA1gHaKd?w=141&h=199&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Pearl Millet Flour</h2>
+<div class="price">₹430</div>
+<div class="unit">5kg</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Pearl Millet Flour"
+        data-price="430"
+        data-unit="5kg">
+  Add to Cart
+</button>
+</div></div>
+    </div>
+    <script>
+    // Load cart from localStorage
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// Select ALL add-to-cart buttons
+const button = document.querySelectorAll(".add-to-cart");
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+    const item = {
+      name: button.dataset.name,
+      price: Number(button.dataset.price),
+      unit: button.dataset.unit,
+      qty: 1
+    };
+
+    // Check if item already exists
+    const existing = cart.find(i => i.name === item.name);
+
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push(item);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(`${item.name} added to cart`);
+    console.log(cart);
+  });
+});
+
+</script>
+<script>
+  const buttons = document.querySelectorAll(".add-to-cart");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const item = {
+        name: btn.dataset.name,
+        price: btn.dataset.price,
+        unit: btn.dataset.unit,
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      // check if item already exists
+      const existing = cart.find(p => p.name === item.name);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(item);
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+
+      alert("Item added to cart");
+    });
+  });
+</script>
+
+
+</body>
+</html>

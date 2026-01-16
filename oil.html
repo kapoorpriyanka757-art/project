@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            text-decoration: none;
+            list-style: none;
+            font-family: sans-serif;
+        }
+        body{
+            background-color: rgb(205, 149, 81);
+        }
+        .main{
+        width: 100%;
+        background-color: #2f3e46;
+        padding: 25px 0;
+        display: flex;
+        justify-content: center;
+    }
+    .search{
+        width: 40%;
+        min-width: 260px;
+        padding: 15px 20px;
+        border-radius: 12px;
+        border: none;
+        outline: none;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    padding:40px 60px;
+}
+
+/* PRODUCT CARD */
+.card{
+    background:#fff;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.12);
+    transition:transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 14px 30px rgba(0,0,0,0.18);
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+.card-content{
+    padding:18px;
+}
+.card h2{
+    font-size:22px;
+    margin-bottom:6px;
+}
+.price{
+    font-size:20px;
+    font-weight:bold;
+    color:#2e7d32;
+    margin-bottom:4px;
+}
+.unit{
+    font-size:14px;
+    color:#666;
+}
+.rating{
+    color:#f9a825;
+    margin:6px 0;
+}
+.btn{
+    display:block;
+    margin-top:12px;
+    padding:12px;
+    text-align:center;
+    background:#6a9850;
+    color:#fff;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+.btn:hover{
+    background:#567c40;
+}
+  .container{ padding: 20px;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 2fr 2fr 2fr;
+    grid-gap: 20px;
+  }
+  .nav-btn{
+  background:#6a9850;
+  color:white;
+  padding:12px 20px;
+  margin-right:20px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+.nav-btn:hover{
+  background:#567c40;
+}
+
+
+   
+
+
+   
+</style>
+</head>
+<body>
+    <div class="main">
+        <a href="index.html" class="nav-btn">Home</a>
+        <input type="text" placeholder="Search here..." class="search">
+
+    </div>
+    <div class="container">
+        <div class="card">
+            <img src="data:image/webp;base64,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">
+        <div class="card-content">
+<h2>Coconut Oil</h2>
+<div class="price">₹120</div>
+<div class="unit">500 g pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Spices"
+        data-price="120"
+        data-unit="500 g pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.m016cm35TDP4oMQZFPax-wHaHa?w=186&h=186&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Cooking Oil</h2>
+<div class="price">₹120</div>
+<div class="unit">500 g pack</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Spices"
+        data-price="120"
+        data-unit="500 g pack">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.Ik1N72nSWxpEQVI4AeQjHAHaE7?w=262&h=180&c=7&r=0&o=7&pid=1.7&rm=3">
+       <div class="card-content">
+<h2>Olive Oil</h2>
+<div class="price">₹548</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Olive Oil"
+        data-price="548"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div> </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.G8MqsP8qgBELBmeLgmpjNAHaFW?w=251&h=181&c=7&r=0&o=7&pid=1.7&rm=3">
+             <div class="card-content">
+<h2>Almond Oil</h2>
+<div class="price">₹218</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Almond Oil"
+        data-price="218"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.JcxecbjfZtdn2Ff5rhqc9gHaHa?w=200&h=200&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Soyabean Oil</h2>
+<div class="price">₹70</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Soyabean Oil"
+        data-price="70"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.54IkkAQJX0Fy54XHCusnlQHaHa?w=198&h=198&c=7&r=0&o=7&pid=1.7&rm=3">
+       <div class="card-content">
+<h2>Canola Oil</h2>
+<div class="price">₹100</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Canola Oil"
+        data-price="100"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div> </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.mhecuJ9mw6lQurr9W_JksAHaF5?w=237&h=189&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Rice Bran Oil</h2>
+<div class="price">₹50</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Rice Bran Oil"
+        data-price="50"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.wgLroEAzbn7QYEjuma-mrQHaHa?w=191&h=191&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Peanut Oil</h2>
+<div class="price">₹80</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Peanut Oil"
+        data-price="80"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.pCbti5EIJeE0a18nqMxLVgHaE8?w=277&h=184&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Sesame Oil</h2>
+<div class="price">₹140</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Sesame Oil"
+        data-price="140"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.4cE2HAn_SVGD1jx1djjkuAHaHa?w=201&h=201&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Sunflower Oil</h2>
+<div class="price">₹80</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Sunflower Oil"
+        data-price="80"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.KtILuqJWDD9l89ZWQ05BWQHaHa?w=194&h=194&c=7&r=0&o=7&pid=1.7&rm=3">
+        <div class="card-content">
+<h2>Vegetable Oil</h2>
+<div class="price">₹80</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Vegetable Oil"
+        data-price="80"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div></div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.POmBl4PPT4FXKIECGq1Z8gHaHa?w=194&h=194&c=7&r=0&o=7&pid=1.7&rm=3">
+       <div class="card-content">
+<h2>Mustard Oil</h2>
+<div class="price">₹80</div>
+<div class="unit">500ml</div>
+<div class="rating">★★★★☆</div>
+<button class="btn add-to-cart"
+        data-name="Mustard Oil"
+        data-price="80"
+        data-unit="500ml">
+  Add to Cart
+</button>
+</div> </div>
+       
+    </div>
+    <script>
+    // Load cart from localStorage
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// Select ALL add-to-cart buttons
+const button = document.querySelectorAll(".add-to-cart");
+
+buttons.forEach(button => {
+  button.addEventListener("click", () => {
+    const item = {
+      name: button.dataset.name,
+      price: Number(button.dataset.price),
+      unit: button.dataset.unit,
+      qty: 1
+    };
+
+    // Check if item already exists
+    const existing = cart.find(i => i.name === item.name);
+
+    if (existing) {
+      existing.qty += 1;
+    } else {
+      cart.push(item);
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+
+    alert(`${item.name} added to cart`);
+    console.log(cart);
+  });
+});
+
+</script>
+<script>
+  const buttons = document.querySelectorAll(".add-to-cart");
+
+  buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+      const item = {
+        name: btn.dataset.name,
+        price: btn.dataset.price,
+        unit: btn.dataset.unit,
+        qty: 1
+      };
+
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+      // check if item already exists
+      const existing = cart.find(p => p.name === item.name);
+
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push(item);
+      }
+
+      localStorage.setItem("cart", JSON.stringify(cart));
+
+      alert("Item added to cart");
+    });
+  });
+</script>
+
+
+</body>
+</html>
